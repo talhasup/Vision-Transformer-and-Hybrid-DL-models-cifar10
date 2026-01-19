@@ -1,7 +1,7 @@
 # Vision-Transformer-and-Hybrid-DL-models-cifar10
 Vision Transformer (ViT) implementation for CIFAR-10 image classification with comparison against transfer-learned ResNet and CNN-based hybrid models.
 
-Overview
+Overview:
 This repository contains an implementation of a Vision Transformer (ViT) for CIFAR-10 image classification. The project compares the performance of ViT with a transfer-learned ResNet and a CNN-based hybrid architecture, focusing on classification accuracy, efficiency, and inference performance.
 
 Key Features
